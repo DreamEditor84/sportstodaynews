@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Live Stream - UEFA Super Cup & Champions League</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Watch UEFA Super Cup & Champions League Play-Offs live online. PSG vs Tottenham on Aug 13, UCL matches Aug 19/20 & 26/27.">
+    <meta name="keywords" content="UEFA Super Cup, Champions League, PSG vs Tottenham, live stream, football, soccer">
+    <meta name="author" content="Sports Live Stream">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Watch UEFA Super Cup & Champions League Live">
+    <meta property="og:description" content="Stream PSG vs Tottenham and all Champions League matches live online.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourwebsite.com">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header>
+        <nav>
+            <a href="#" class="logo">
+                <i class="fas fa-futbol"></i>
+                SportsLive
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#highlights">Highlights</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-badge">LIVE AUGUST 2024</span>
+            <h1 class="hero-title">UEFA Super Cup & Champions League</h1>
+            <p class="hero-subtitle">Don't miss the biggest European football matches of the summer! Watch PSG vs Tottenham and all Champions League play-offs live in HD quality.</p>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events-section" id="events">
+        <div class="section-header">
+            <h2 class="section-title">Upcoming Matches</h2>
+            <p class="section-subtitle">Get ready for thrilling football action</p>
+        </div>
+
+        <div class="events-grid">
+            <!-- Event Card 1: UEFA Super Cup -->
+            <div class="event-card">
+                <div class="event-header">
+                    <span class="event-badge">PREMIER EVENT</span>
+                    <h3 class="event-title">UEFA Super Cup</h3>
+                    <p class="event-date">August 13, 2024 • 20:00 CET</p>
+                </div>
+                <div class="event-body">
+                    <div class="matchup">
+                        <div class="team">
+                            <div class="team-logo">
+                                <img src="assets/images/psg-logo.png" alt="PSG Logo">
+                            </div>
+                            <div class="team-name">PSG</div>
+                        </div>
+                        <div class="vs">VS</div>
+                        <div class="team">
+                            <div class="team-logo">
+                                <img src="assets/images/tottenham-logo.png" alt="Tottenham Logo">
+                            </div>
+                            <div class="team-name">Tottenham</div>
+                        </div>
+                    </div>
+                    
+                    <div class="countdown-container">
+                        <p class="countdown-label">Match starts in:</p>
+                        <div class="countdown" id="countdown1">
+                            <div class="countdown-item">
+                                <div class="countdown-number" id="days1">00</div>
+                                <div class="countdown-unit">Days</div>
+                            </div>
+                            <div class="countdown-item">
+                                <div class="countdown-number" id="hours1">00</div>
+                                <div class="countdown-unit">Hours</div>
+                            </div>
+                            <div class="countdown-item">
+                                <div class="countdown-number" id="minutes1">00</div>
+                                <div class="countdown-unit">Minutes</div>
+                            </div>
+                            <div class="countdown-item">
+                                <div class="countdown-number" id="seconds1">00</div>
+                                <div class="countdown-unit">Seconds</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="event-actions">
+                        <button class="btn btn-primary" onclick="showCountdown('UEFA Super Cup')">
+                            <i class="fas fa-play"></i> Watch Live
+                        </button>
+                        <button class="btn btn-secondary">
+                            <i class="fas fa-bell"></i> Remind Me
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event Card 2: Champions League Play-Offs -->
+            <div class="event-card">
+                <div class="event-header">
+                    <span class="event-badge">MULTIPLE MATCHES</span>
+                    <h3 class="event-title">Champions League Play-Offs</h3>
+                    <p class="event-date">Aug 19/20 & 26/27 • Various Times</p>
+                </div>
+                <div class="event-body">
+                    <div class="matchup">
+                        <div class="team">
+                            <div class="team-logo">
+                                <img src="assets/images/ucl-logo.png" alt="UCL Logo">
+                            </div>
+                            <div class="team-name">Top Teams</div>
+                        </div>
+                        <div class="vs">VS</div>
+                        <div class="team">
+                            <div class="team-logo">
+                                <i class="fas fa-fist-raised"></i>
+                            </div>
+                            <div class="team-name">Contenders</div>
+                        </div>
+                    </div>
+                    
+                    <div class="countdown-container">
+                        <p class="countdown-label">First match in:</p>
+                        <div class="countdown" id="countdown2">
+                            <div class="countdown-item">
+                                <div class="countdown-number" id="days2">00</div>
+                                <div class="countdown-unit">Days</div>
+                            </div>
+                            <div class="countdown-item">
+                                <div class="countdown-number" id="hours2">00</div>
+                                <div class="countdown-unit">Hours</div>
+                            </div>
+                            <div class="countdown-item">
+                                <div class="countdown-number" id="minutes2">00</div>
+                                <div class="countdown-unit">Minutes</div>
+                            </div>
+                            <div class="countdown-item">
+                                <div class="countdown-number" id="seconds2">00</div>
+                                <div class="countdown-unit">Seconds</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="event-actions">
+                        <button class="btn btn-primary" onclick="showCountdown('Champions League')">
+                            <i class="fas fa-play"></i> Watch All Matches
+                        </button>
+                        <button class="btn btn-secondary">
+                            <i class="fas fa-calendar"></i> View Schedule
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-broadcast-tower"></i>
+                </div>
+                <h3 class="feature-title">HD Quality Streams</h3>
+                <p class="feature-description">Watch all matches in crystal clear HD quality with no buffering or lag.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <h3 class="feature-title">Worldwide Access</h3>
+                <p class="feature-description">Stream from anywhere in the world on any device - mobile, tablet, or desktop.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <h3 class="feature-title">Secure & Private</h3>
+                <p class="feature-description">Your streaming activity is completely secure with our encrypted connections.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3 class="feature-title">24/7 Support</h3>
+                <p class="feature-description">Get help anytime with our dedicated customer support team.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">Don't Miss a Single Goal!</h2>
+            <p class="cta-subtitle">Join thousands of football fans watching live. Get instant access to all UEFA matches.</p>
+            <a href="https://otieu.com/4/9678055" class="cta-button" onclick="showCountdown('All Matches')" target="_blank">
+                <i class="fas fa-rocket"></i> Watch Now - Limited Access
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About SportsLive</h3>
+                <p>Your premier destination for live sports streaming. Watch all major football events in HD quality.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#events">Live Events</a></li>
+                    <li><a href="#schedule">Schedule</a></li>
+                    <li><a href="#highlights">Highlights</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Disclaimer</a></li>
+                    <li><a href="#">DMCA</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                    <a href="#" style="color: var(--text-secondary); font-size: 1.5rem;"><i class="fab fa-facebook"></i></a>
+                    <a href="#" style="color: var(--text-secondary); font-size: 1.5rem;"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="color: var(--text-secondary); font-size: 1.5rem;"><i class="fab fa-instagram"></i></a>
+                    <a href="#" style="color: var(--text-secondary); font-size: 1.5rem;"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 SportsLive. All rights reserved. | This is a demo page for promotional purposes.</p>
+        </div>
+    </footer>
+
+    <!-- Countdown Modal -->
+    <div class="countdown-modal" id="countdownModal">
+        <div class="countdown-content">
+            <div class="countdown-spinner"></div>
+            <p class="countdown-text">Preparing your live stream...</p>
+            <div class="countdown-timer" id="modalCountdown">5</div>
+            <p class="countdown-message">You'll be redirected to the stream in a few seconds</p>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
